@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11181a">
+<meta name="referrer" content="no-referrer">
+<title>Meridian 10 · После дождя — скачать для Windows</title>
+<meta name="description" content="Ограбления и погони на улицах приморского города. Два сетевых мира, отряды до трёх игроков и тренировка без интернета.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Meridian 10 · После дождя">
+<meta property="og:image" content="https://mrak0be5.github.io/meridian-10/img/rain.webp">
+<meta property="og:description" content="Играй за горожанина или патруль. Скачай игру для Windows и собери отряд из друзей.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="type/unbounded.ttf" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Unbounded;src:url('type/unbounded.ttf') format('truetype');font-weight:200 900;font-display:swap}
+@font-face{font-family:Golos;src:url('type/golostext.ttf') format('truetype');font-weight:400 900;font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#121819;--paper:#f0eee6;--fire:#ff6238;--sun:#ff8050;--sea:#b6ded8;--line:#ffffff39;--head:Unbounded,Arial,sans-serif;--mono:Consolas,"Courier New",monospace;--gutter:clamp(22px,6.1vw,120px);scroll-behavior:smooth;scroll-padding-top:14px}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.49 Golos,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,ul,ol{margin:0}button,a{color:inherit;font:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #53bbdb;outline-offset:4px}svg{display:block;flex-shrink:0}img{display:block;max-width:100%}strong,b{font-weight:700}
+.bound{width:min(calc(100% - var(--gutter)*2),1520px);margin-inline:auto}
+.row,nav,.logo,.nav-link,.download,.hero-nav,.movie-btn,.section-head,.gallery-head,.arrows,.steps li,.end,.slider-btn,.chip,.density,.toggle,.facts{display:flex;align-items:center}
+.row,.hero-nav,.gallery-head,.end,.section-head{justify-content:space-between}
+.small{font:700 12px/1.45 var(--mono);letter-spacing:.115em;text-transform:uppercase}
+.hero{background:#0b1417;isolation:isolate;position:relative;overflow:hidden}
+.still{position:absolute;inset:0;z-index:-1}
+.still img{width:81%;height:100%;position:absolute;inset:0 0 0 auto;object-fit:cover;object-position:29% 56%;opacity:0;transition:opacity .42s ease}
+.still img.current{opacity:1}
+.still:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1417 0%,#0b1417 19%,#0b1417d9 32%,#0b14178a 45%,transparent 71%),linear-gradient(0deg,#0b1417 0%,#0b1417ab 9%,transparent 37%,transparent 73%,#080d10ab 100%)}
+header{height:86px;border-bottom:1px solid var(--line);gap:20px}
+.logo{gap:12px;font:850 16px/1 var(--head);letter-spacing:-.032em}
+.mark{width:34px;height:24px;position:relative;transform:skew(-19deg);margin:0 5px}
+.mark i,.mark:before,.mark:after{content:"";height:100%;background:var(--fire);width:9px;position:absolute;left:0;bottom:0}
+.mark i{left:12px;height:70%}.mark:after{left:24px}
+.logo em{font-style:normal;color:var(--sun)}
+nav{gap:clamp(20px,3vw,60px);font:500 15px Golos,Arial,sans-serif}
+nav a,.nav-link{text-shadow:0 1px 5px #0006}
+nav a:hover,.nav-link:hover,.mutelink:hover{color:var(--sun)}
+.nav-link{padding:10px 0;gap:12px;font-weight:600;font-size:15px}
+.intro{padding:clamp(76px,8.4vw,160px) 0 clamp(63px,7vw,120px)}
+.kicker{display:flex;align-items:center;gap:14px;color:var(--sea)}
+.kicker:before{content:"";height:2px;width:39px;background:currentColor}
+h1{font:900 clamp(58px,6.15vw,109px)/.97 var(--head);letter-spacing:-.075em;margin:23px 0 0 -.046em;white-space:nowrap;transform:skewX(-6deg);width:fit-content}
+h1 span{display:inline-block;color:var(--fire);margin-left:.064em}
+.sub{font:530 clamp(23px,2.44vw,42px)/1.14 var(--head);letter-spacing:-.042em;margin:12px 0 0}
+.lede{margin:26px 0 33px;color:#e3e7e5;max-width:435px;font-size:clamp(17px,1.35vw,22px);text-wrap:pretty;line-height:1.55}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:26px}
+.download{display:inline-flex;justify-content:center;gap:18px;background:var(--fire);color:#110f0d;min-height:64px;max-width:100%;border-radius:5px;font-weight:750;font-size:18px;padding:13px 27px;transition:background .16s ease,transform .16s ease}
+.download:hover{background:#ff8259;transform:translateY(-2px)}
+.movie-btn{gap:12px;font-size:16px;font-weight:600}
+.play{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #fff9;background:#0711166e;flex:none}
+.play:after{content:"";width:0;height:0;border-left:11px solid;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.movie-btn:hover .play{color:var(--sun);border-color:currentColor}
+.meta{margin-top:14px;color:#b1bfbe;font-size:13px}
+.hero-nav{padding:18px 0 31px;gap:20px;border-top:1px solid var(--line)}
+.facts{gap:22px;font-size:14px;font-weight:500;line-height:1.4;color:#e6e9e5}
+.facts span+span{border-left:1px solid var(--line);padding-left:22px}
+.facts strong{color:var(--sea);font-weight:600}
+.slider-btn{gap:15px;font-size:14px;font-weight:500}.slider-btn .small{color:var(--sun)}
+.arrows{gap:7px}.round{display:grid;place-items:center;width:45px;height:45px;border:1px solid #afb7b564;border-radius:50%;line-height:1}
+.round:hover{background:var(--paper);color:#161d1d}
+.round.prev span{transform:rotate(180deg)}
+h2{font:670 clamp(28px,3.8vw,68px)/1.13 var(--head);letter-spacing:-.06em;text-wrap:balance}
+.media{padding:clamp(62px,7.3vw,125px) 0;background:var(--paper);color:var(--ink)}
+.section-head{align-items:flex-end;gap:22px;margin-bottom:32px}.section-head p{max-width:345px;color:#44504e}
+.section-tag{margin-bottom:13px;color:#a1391e}
+.viewer{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(240px,1fr);gap:24px}
+.screen{min-width:0;background:#081313;position:relative;aspect-ratio:16/9;align-self:start;border-radius:9px;overflow:hidden}
+.screen video,.screen img{width:100%;height:100%;object-fit:contain;display:block}
+[hidden]{display:none!important}.start-film{display:grid;position:absolute;inset:0;place-items:center;width:100%;height:100%;color:#fff;background:linear-gradient(0deg,#0007,transparent 52%)}
+.start-film .play{width:79px;height:79px;background:var(--fire);color:var(--ink);border:0;transition:scale .18s}.start-film .play:after{border-left-width:17px;border-top-width:10px;border-bottom-width:10px}
+.start-film:hover .play{scale:1.06}.playlist{display:flex;flex-direction:column;justify-content:space-between;gap:5px}
+.chip{gap:18px;flex:1;min-height:72px;width:100%;text-align:left;padding:9px 14px;border:1px solid #babdb44f;border-radius:7px;transition:background .15s}
+.chip:hover{background:#e2e0d7}.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.chip img{object-fit:cover;width:clamp(68px,7vw,122px);aspect-ratio:1.6;border-radius:4px}
+.chip b{display:block;font:600 clamp(14px,1.17vw,19px)/1.32 Golos,Arial,sans-serif;text-wrap:balance}
+.chip small{display:block;font-size:13px;margin-top:3px;opacity:.74}.chip[aria-pressed=true] small{color:#fdac85;opacity:1}
+.gallery-head{margin:23px 0 0;gap:15px;font-size:15px;color:#374240}.gallery-head a{text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.gallery-head a:hover{color:#b24021}
+.tutorial{padding:clamp(56px,6.7vw,110px) 0}
+.tutorial .section-tag{color:var(--sun)}.steps{padding:0;list-style:none;display:grid;gap:3.3vw;grid-template-columns:repeat(3,minmax(0,1fr));margin:39px 0 52px}
+.steps li{border-top:1px solid var(--line);padding-top:23px;flex-direction:column;align-items:start;gap:11px}
+.num{color:var(--sun)}h3{font:560 clamp(17px,1.39vw,24px)/1.3 var(--head);letter-spacing:-.035em}
+.steps p,details p{font-size:16px;color:#c5cfcd;line-height:1.65}
+kbd{font:700 13px/1.45 var(--mono);background:#263030;color:var(--paper);border:1px solid #53605e;border-bottom-width:2px;display:inline-block;padding:1px 6px;border-radius:4px;white-space:nowrap}
+.keyline{white-space:nowrap;display:block}.steps strong,details strong{color:var(--paper)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:580;font-size:18px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:20px 0;gap:23px;list-style:none}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font:400 26px/1 var(--mono);color:var(--sea)}
+details[open] summary:after{content:"−"}details p{padding:0 0 25px;max-width:810px;overflow-wrap:anywhere}
+details a{color:var(--sea);text-decoration:underline;text-underline-offset:4px}
+code{font:14px/1.5 var(--mono);display:block;overflow-wrap:anywhere;user-select:all;color:var(--sea);margin-top:9px}
+.end{margin-top:44px;gap:24px;flex-wrap:wrap}
+footer{padding:22px 0 35px;border-top:1px solid var(--line);font-size:14px;color:#b4bfbe}footer .row{gap:22px;flex-wrap:wrap}
+footer a:hover{color:white}
+.expand-mark{display:grid;grid-template-columns:6px 6px;grid-template-rows:6px 6px;gap:4px}
+.expand-mark i{border:2px solid currentColor;border-width:2px 0 0 2px}
+.expand-mark i:nth-child(2){transform:rotate(90deg)}.expand-mark i:nth-child(3){transform:rotate(-90deg)}.expand-mark i:nth-child(4){transform:rotate(180deg)}
+#gallery{padding:0;margin:auto;max-width:96vw;max-height:96vh;max-height:96dvh;width:fit-content;background:#0b1417;color:var(--paper);border:1px solid var(--line);border-radius:8px}
+#gallery::backdrop{background:#050809ee}
+#gallery img{max-height:calc(96vh - 82px);max-height:calc(96dvh - 82px);max-width:calc(96vw - 2px);width:auto;height:auto;object-fit:contain}
+#gallery .row{padding:12px clamp(12px,2vw,24px);gap:10px;font-size:clamp(13px,1.22vw,17px)}
+#gallery .close{font:400 27px/1 Arial}#gallery .round{flex:none}
+#photo-name{max-width:420px;line-height:1.28}
+.more-films{display:flex;flex-wrap:wrap;gap:6px 21px;margin-top:18px;border-top:1px solid #13181824;padding-top:18px;font-size:15px}
+.more-films span{color:#485653}.more-films a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1050px){
+:root{--gutter:5vw}header{height:74px}nav{gap:25px}nav a,.nav-link{font-size:14px}
+.lede{max-width:356px}.intro{padding:75px 0}.still img{width:93%;object-position:24% center}
+.still:after{background:linear-gradient(90deg,#0b1417 0%,#0b1417 7%,#0b1417c2 30%,#0b141731 68%),linear-gradient(0deg,#0b1417 0%,transparent 42%,transparent 68%,#080d10bd)}
+.actions{gap:17px}.download{font-size:17px;padding:12px 19px}.movie-btn{font-size:15px}.hero-nav{align-items:flex-start;gap:14px;flex-direction:column-reverse}.slider-btn{width:100%;justify-content:space-between}.facts{font-size:13px;width:100%;gap:16px}
+.viewer{grid-template-columns:1fr;gap:14px}.playlist{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.chip{padding:8px;display:block}.chip img{width:100%;margin-bottom:10px;aspect-ratio:16/9}.chip b,.chip small{margin-left:4px}
+.chip small{font-size:12px}.steps{grid-template-columns:1fr;gap:25px}.steps li{gap:10px;padding-top:20px}h3{font-size:21px}.section-head{display:block}.section-head p{margin-top:16px;max-width:500px}
+}
+@media(max-width:760px){header nav{display:flex;position:absolute;top:66px;left:var(--gutter);right:var(--gutter);justify-content:flex-start;gap:6px;z-index:2}header nav a{color:white;border-radius:4px;padding:8px 11px;background:#0b1417bd;font-size:13px}.intro{padding-top:74px}.movie-btn{width:100%;margin-top:2px}.still img{object-position:34% 50%}h1{font-size:7.6vw}.meta{margin-top:19px}.facts span+span{padding-left:12px}.facts{gap:12px}.chip{padding:6px}.chip b{font-size:14px}.chip small{font-size:11px}.gallery-head{flex-wrap:wrap;font-size:14px}}
+@media(max-width:620px){
+:root{--gutter:5.7vw}header{height:66px;gap:8px}.logo{font-size:14px;gap:10px}.nav-link{font-size:13px;gap:7px}.mark{scale:.77;transform-origin:left center;margin-right:0}
+.still img{width:100%;height:clamp(285px,76vw,455px);object-position:50% center}
+.still:after{background:linear-gradient(180deg,#071115cc,transparent 11%,transparent 18%,#0b1417 clamp(281px,75vw,453px))}
+.intro{padding:clamp(154px,43vw,247px) 0 24px}
+.small{font-size:11px;letter-spacing:.085em}.kicker{gap:10px;text-shadow:0 1px 5px #000}.kicker:before{width:19px}
+h1{font-size:10.7vw;margin-top:14px}.sub{font-size:clamp(20px,5.25vw,30px);margin-top:10px}
+.lede{font-size:16px;max-width:100%;margin:19px 0 24px}.actions{display:grid;grid-template-columns:1fr;gap:0;justify-items:center}
+.download{font-size:17px;gap:10px;min-height:59px;width:100%;padding:12px}
+.movie-btn{justify-content:center;order:3;margin-top:16px;font-size:15px;width:fit-content}.play{width:35px;height:35px}
+.meta{margin:11px 0 0;text-align:center;font-size:12px}.hero-nav{padding:16px 0 26px;gap:20px}.facts{font-size:13px;gap:8px;align-items:flex-start}.facts span{flex:1;max-width:125px}.facts strong{display:block;font-size:16px}
+.slider-btn{position:absolute;top:clamp(128px,36vw,214px);left:var(--gutter);width:calc(100% - 2*var(--gutter));gap:7px;justify-content:flex-end}.slider-btn #caption,.slider-btn #number{display:none}.slider-btn .round{background:#0b1417ad;color:white}.slider-btn .small{font-size:10px}.slider-btn .arrows{gap:6px}.round{width:40px;height:40px}
+.media,.tutorial{padding:44px 0}.section-head{margin-bottom:23px}.section-head p{font-size:15px}
+.playlist{grid-template-columns:repeat(2,minmax(0,1fr))}.chip b{overflow-wrap:anywhere}.chip{padding:7px 7px 10px}.gallery-head{margin-top:18px;gap:8px}.chip img{margin-bottom:7px}
+.start-film .play{width:55px;height:55px}.start-film .play:after{border-left-width:12px;border-top-width:8px;border-bottom-width:8px}
+.steps{margin:26px 0 35px}.steps li{gap:7px}.steps p,details p{font-size:15px}summary{font-size:16px}.end{margin-top:35px}footer{font-size:13px}
+}
+@media(max-width:370px){.logo{font-size:12px;gap:4px}.nav-link span{display:none}header nav a{padding:7px;font-size:12px}.slider-btn{font-size:12px}.small{font-size:10px}.facts,.meta{font-size:11px}h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
+<body>
+<main>
+<section class="hero" aria-label="Meridian 10">
+<div class="still" aria-hidden="true">
+<img src="img/rain.webp" class="current" alt="" fetchpriority="high">
+<img src="img/cabin.webp" alt="" fetchpriority="low">
+<img src="img/face.webp" alt="" fetchpriority="low">
+<img src="img/harbor.webp" alt="" fetchpriority="low">
+<img src="img/roof.webp" alt="" fetchpriority="low">
+<img src="img/hands.webp" alt="" fetchpriority="low">
+<img src="img/sky.webp" alt="" fetchpriority="low">
+</div>
+<div class="bound">
+<header class="row"><a class="logo" href="#home" id="home"><span class="mark" aria-hidden="true"><i></i></span><span>MERIDIAN <em>10</em></span></a>
+<nav aria-label="Разделы"><a href="#media">Кадры из игры</a><a href="#start">Как начать</a><a href="#team">С друзьями</a></nav>
+<a class="nav-link" href="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Windows.zip">Скачать игру <span aria-hidden="true" style="font:700 1.31em/1 Arial">↓</span></a></header>
+<div class="intro">
+<div class="kicker small">Сетевой экшен · Windows x64</div>
+<h1>MERIDIAN<span>10</span></h1>
+<p class="sub">После дождя</p>
+<p class="lede">У инкассаторов две остановки. Выберите место для перехвата или выйдите в патруль, чтобы довезти деньги до банка.</p>
+<div class="actions">
+<a href="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Windows.zip" class="download"><span aria-hidden="true" style="font:700 1.31em/1 Arial">↓</span>Скачать для Windows</a>
+<a href="#media" class="movie-btn"><span class="play" aria-hidden="true"></span>Смотреть геймплей</a>
+</div>
+<p class="meta">ZIP · 975,7 МиБ &nbsp; / &nbsp; DirectX 12 · Shader Model 6</p>
+</div>
+<div class="hero-nav"><div class="facts"><span><strong>2 мира</strong> на выбор</span><span><strong>До 50</strong> игроков в мире</span><span><strong>До 3</strong> в отряде</span></div>
+<div class="slider-btn">
+<span class="small" id="number">01 / 07</span><span id="caption" aria-live="polite">Патруль в дождь</span>
+<div class="arrows"><button type="button" class="round" id="expand" title="Открыть кадр целиком" aria-label="Открыть кадр целиком" aria-haspopup="dialog" aria-controls="gallery"><span class="expand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><button type="button" class="round prev" aria-label="Предыдущий кадр"><span aria-hidden="true" style="font:400 25px/1 Arial">→</span></button><button type="button" class="round next" aria-label="Следующий кадр"><span aria-hidden="true" style="font:400 25px/1 Arial">→</span></button></div>
+</div></div>
+</div>
+</section>
+<dialog id="gallery" aria-labelledby="photo-name">
+<img id="photo" alt="">
+<div class="row"><span id="photo-name" aria-live="polite">Патруль в дождь</span><div class="arrows">
+<button class="round prev" type="button" aria-label="Предыдущий кадр"><span aria-hidden="true" style="font:400 25px/1 Arial">→</span></button><button class="round next" type="button" aria-label="Следующий кадр"><span aria-hidden="true" style="font:400 25px/1 Arial">→</span></button>
+<button type="button" class="round close" aria-label="Закрыть просмотр" autofocus>×</button></div></div>
+</dialog>
+<section class="media" id="media">
+<div class="bound">
+<div class="section-head"><div><div class="section-tag small">Запись игры · Unreal Engine 5.9</div><h2>Город в движении</h2></div>
+<p>Посмотрите на квартал глазами патруля, прокатитесь с напарником и загляните в зал движений.</p></div>
+<div class="viewer">
+<div class="screen">
+<video id="film" controls muted playsinline preload="none" poster="img/clip0.webp" aria-label="Видео из игры без звука" src="watch/0.mp4"></video>
+<button type="button" id="play" aria-label="Воспроизвести без звука" class="start-film"><span class="play"></span></button>
+</div>
+<div class="playlist" aria-label="Выбрать видео">
+<button type="button" class="chip" data-description="Патруль догоняет подозреваемого у станции метро." data-source="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Patrol.mp4" aria-pressed="true"><img alt="" loading="lazy" src="img/clip0.webp"><span><b>Выйти в патруль</b><small>Видео · 14 с</small></span></button>
+<button type="button" class="chip" data-description="Два игрока садятся на один мотоцикл и пересекают квартал." data-source="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Ride.mp4" aria-pressed="false"><img alt="" loading="lazy" src="img/clip1.webp"><span><b>Поездка вдвоём</b><small>Видео · 12 с</small></span></button>
+<button type="button" class="chip" data-description="Проникновение в хранилище. Игрок следит за нагревом привода и забирает выручку." data-source="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Vault.mp4" aria-pressed="false"><img alt="" loading="lazy" src="img/clip2.webp"><span><b>Хранилище банка</b><small>Видео · 18 с</small></span></button>
+<button type="button" class="chip" data-description="Прыжки и подъём на уступ в зале движений. В полной записи 42 сцены." data-source="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Movement.mp4" aria-pressed="false"><img alt="" loading="lazy" src="img/clip3.webp"><span><b>Зал движений</b><small>Видео · 16 с</small></span></button>
+</div>
+</div>
+<div class="gallery-head"><span id="story" aria-live="polite">Патруль догоняет подозреваемого у станции метро.</span><a id="complete" href="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Patrol.mp4">Полная запись ↓</a></div>
+<div class="more-films"><span>Ещё две записи</span><a href="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Pier.mp4">Набережная ↓</a><a href="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-M8.mp4">Линия метро М8 ↓</a></div>
+</div></section>
+<section id="start" class="tutorial"><div class="bound">
+<div class="section-tag small">Первая смена</div><h2>Как попасть в город</h2>
+<ol class="steps">
+<li><div class="num small">01 &nbsp; / &nbsp; Установка</div><h3>Распакуйте ZIP</h3><p>Извлеките все файлы в одну папку. Запустите <strong>Meridian 10.exe</strong>. Unreal Engine уже входит в сборку.</p></li>
+<li><div class="num small">02 &nbsp; / &nbsp; Подключение</div><h3>Выберите мир</h3><p>У миров раздельный прогресс. Для встречи с друзьями выберите один и тот же мир.</p>
+<div><span class="keyline"><kbd>F2</kbd> → <kbd>F4</kbd> → <kbd>Enter</kbd> &nbsp; Гавань</span>
+<span class="keyline"><kbd>F2</kbd> → <kbd>F5</kbd> → <kbd>Enter</kbd> &nbsp; Маяк</span></div></li>
+<li><div class="num small">03 &nbsp; / &nbsp; Роль</div><h3>Выберите сторону</h3><p>Нажмите <kbd>1</kbd> для игры за горожанина или <kbd>2</kbd> для выхода в патруль. Подтвердите вход клавишей <kbd>Enter</kbd>. В городе <kbd>M</kbd> открывает карту.</p></li>
+</ol>
+<div id="team">
+<details open><summary>Как собрать отряд?</summary><p>В меню района один игрок нажимает <kbd>P</kbd>, затем <kbd>C</kbd> и сообщает друзьям шесть цифр. Остальные нажимают <kbd>P</kbd>, вводят код и подтверждают его клавишей <kbd>Enter</kbd>. Выйдите на смену за одну сторону.</p></details>
+<details><summary>Как начать без интернета?</summary><p>В меню нажмите <kbd>F2</kbd> → <kbd>F3</kbd> для локальной тренировки. Её прогресс хранится отдельно. На первой смене горожанина у витрины «Прибой» удерживайте <kbd>F</kbd>, отпустите и удерживайте <kbd>E</kbd>. Следуйте по жёлтой линии к скупщику. После продажи заберите пачку со стойки.</p></details>
+<details><summary>Где настроить графику и увидеть новые движения?</summary><p><kbd>Shift</kbd> + <kbd>F12</kbd> открывает четыре профиля графики и счётчик кадров. В автомобиле нажмите <kbd>F4</kbd> для вида из салона. Из меню района перейдите в лобби торгового центра клавишей <kbd>Esc</kbd>, затем нажмите <kbd>F1</kbd> → <kbd>F3</kbd> → <kbd>End</kbd>. В зале можно замедлить любую из 42 сцен. Часть трюков доступна только для просмотра в зале.</p></details>
+<details><summary>Требования и проверка скачанного файла</summary><p>Нужны Windows x64, DirectX 12 и видеокарта с поддержкой Shader Model 6. Лаунчер проверяет подпись обновления с GitHub и хранит скачанные версии в <strong>%LOCALAPPDATA%&#92;Meridian10Launcher</strong>. Если появится новая сборка, можно нажать «Играть в текущую версию». Для прямого запуска без проверки обновлений откройте <strong>Meridian.exe</strong>. Управление и справка лежат в <strong>PLAY.txt</strong>.<br><br><a href="https://github.com/Mrak0be5/meridian-10/releases/tag/v10.0.0">Релиз 10.0.0 на GitHub</a> · 1 023 093 585 байт · <a href="SHA256.txt">SHA-256</a><code>09d1f5900dd399b9b158dfec6ee4dcc3350dd8a2e5b9d1b6bf5c7103809ef991</code></p></details>
+</div>
+<div class="end"><a class="download" href="https://github.com/Mrak0be5/meridian-10/releases/download/v10.0.0/Meridian-10-Windows.zip"><span aria-hidden="true" style="font:700 1.31em/1 Arial">↓</span>Скачать для Windows</a><a class="mutelink" href="https://mrak0be5.github.io/meridian-9/">Предыдущая версия · Meridian 9 ↗</a></div>
+</div></section></main>
+<footer><div class="bound row"><span>Meridian 10 · После дождя</span><a href="https://github.com/Mrak0be5/meridian-10/releases/tag/v10.0.0">Версия 10.0.0 на GitHub ↗</a></div></footer>
+<script>
+const frames=[...document.querySelectorAll('.still img')];
+const names=['Патруль в дождь','Из салона','Портрет','Инкассация','Сад на крыше','От первого лица','Ночной патруль'];
+const dialog=document.getElementById('gallery'),photo=document.getElementById('photo');
+const descriptions=['Машина патруля на мокрой дороге у перекрёстка','Вид с водительского места через лобовое стекло в дождь','Крупный план персонажа в ателье','Инкассаторский фургон у набережной','Сад на крыше с видом на закат','Смена магазина в перчатках от первого лица','Вертолёт над домами под лунным светом'];
+function showPhoto(){
+ photo.src=frames[current].src;
+ photo.alt=descriptions[current];
+ document.getElementById('photo-name').textContent=names[current];
+}
+let current=0;
+function move(delta){
+ frames[current].classList.remove('current');
+ current=(current+delta+frames.length)%frames.length;
+ frames[current].classList.add('current');
+ document.getElementById('number').textContent=String(current+1).padStart(2,'0')+' / '+String(frames.length).padStart(2,'0');
+ document.getElementById('caption').textContent=names[current];
+}
+document.querySelectorAll('.prev,.next').forEach(el=>el.onclick=()=>{
+ move(el.classList.contains('next')?1:-1);
+ if(dialog.open)showPhoto();
+});
+document.getElementById('expand').onclick=()=>{
+ if(!dialog.showModal){location.href=frames[current].src;return}
+ showPhoto();
+ dialog.showModal();
+};
+dialog.querySelector('.close').onclick=()=>dialog.close();
+dialog.onkeydown=e=>{
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault();move(e.key==='ArrowRight'?1:-1);showPhoto();
+ }
+};
+dialog.onclick=e=>{
+ if(e.target!==dialog)return;
+ const box=dialog.getBoundingClientRect();
+ if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)dialog.close();
+};
+const video=document.getElementById('film'),button=document.getElementById('play');
+const clips=[...document.querySelectorAll('.chip')];
+let chosen=0;
+function choose(i){
+ const item=clips[i];
+ video.pause();
+ chosen=i;
+ clips.forEach((c,j)=>c.setAttribute('aria-pressed',String(i===j)));
+ video.muted=true;
+ video.src='watch/'+i+'.mp4';
+ video.poster='img/clip'+i+'.webp';
+ video.setAttribute('aria-label',item.querySelector('b').textContent+' · видео без звука');
+ document.getElementById('story').textContent=item.dataset.description;
+ document.getElementById('complete').href=item.dataset.source;
+ button.hidden=false;
+}
+function start(){
+ video.muted=true;
+ button.hidden=true;
+ video.play().catch(()=>{button.hidden=false;document.getElementById('story').textContent='Если ролик не открывается, скачайте полную запись.'});
+}
+button.onclick=start;
+video.onplay=()=>{button.hidden=true};
+video.onended=()=>{button.hidden=false};
+clips.forEach((c,i)=>c.onclick=()=>{if(i!==chosen)choose(i);start()});
+</script></body></html>
